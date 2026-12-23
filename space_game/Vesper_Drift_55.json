@@ -1,0 +1,513 @@
+{
+  "name": "The Vesper Drift \u2014 55 routes",
+  "canvas": [
+    2200,
+    1600
+  ],
+  "bidirectional": true,
+  "jumps_per_route": 1,
+  "planets": {
+    "Aster": {
+      "x": 845,
+      "y": 573,
+      "region": "Core",
+      "economy": "Government",
+      "settlement": "urban"
+    },
+    "Kora": {
+      "x": 1000,
+      "y": 488,
+      "region": "Core",
+      "economy": "Finance",
+      "settlement": "urban"
+    },
+    "Lyra": {
+      "x": 1160,
+      "y": 537,
+      "region": "Core",
+      "economy": "Research",
+      "settlement": "urban"
+    },
+    "Brass": {
+      "x": 1340,
+      "y": 502,
+      "region": "Core",
+      "economy": "Steel",
+      "settlement": "urban"
+    },
+    "Vey": {
+      "x": 1455,
+      "y": 664,
+      "region": "Core",
+      "economy": "Shipyards",
+      "settlement": "urban"
+    },
+    "Orra": {
+      "x": 1290,
+      "y": 697,
+      "region": "Core",
+      "economy": "Electronics",
+      "settlement": "urban"
+    },
+    "Midas": {
+      "x": 1100,
+      "y": 665,
+      "region": "Core",
+      "economy": "Trade",
+      "settlement": "urban"
+    },
+    "Lux": {
+      "x": 948,
+      "y": 698,
+      "region": "Core",
+      "economy": "Medicine",
+      "settlement": "urban"
+    },
+    "Argo": {
+      "x": 745,
+      "y": 771,
+      "region": "Core",
+      "economy": "Textiles",
+      "settlement": "urban"
+    },
+    "Pallas": {
+      "x": 868,
+      "y": 911,
+      "region": "Core",
+      "economy": "Machinery",
+      "settlement": "urban"
+    },
+    "Delta": {
+      "x": 1057,
+      "y": 834,
+      "region": "Core",
+      "economy": "Transit",
+      "settlement": "urban"
+    },
+    "Sable": {
+      "x": 1222,
+      "y": 891,
+      "region": "Core",
+      "economy": "Power",
+      "settlement": "urban"
+    },
+    "Eos": {
+      "x": 1420,
+      "y": 844,
+      "region": "Core",
+      "economy": "Shipyards",
+      "settlement": "urban"
+    },
+    "Cato": {
+      "x": 1308,
+      "y": 1038,
+      "region": "Core",
+      "economy": "Chemicals",
+      "settlement": "urban"
+    },
+    "Tyre": {
+      "x": 1103,
+      "y": 1004,
+      "region": "Core",
+      "economy": "Education",
+      "settlement": "urban"
+    },
+    "Iona": {
+      "x": 968,
+      "y": 1111,
+      "region": "Core",
+      "economy": "Food processing",
+      "settlement": "urban"
+    },
+    "Caldera": {
+      "x": 650,
+      "y": 388,
+      "region": "Marches",
+      "economy": "Smelting",
+      "settlement": "provincial"
+    },
+    "Nacre": {
+      "x": 952,
+      "y": 285,
+      "region": "Marches",
+      "economy": "Pearl farms",
+      "settlement": "provincial"
+    },
+    "Torrent": {
+      "x": 1445,
+      "y": 324,
+      "region": "Marches",
+      "economy": "Hydropower",
+      "settlement": "provincial"
+    },
+    "Keld": {
+      "x": 1656,
+      "y": 551,
+      "region": "Marches",
+      "economy": "Fuel depot",
+      "settlement": "provincial"
+    },
+    "Rook": {
+      "x": 1770,
+      "y": 852,
+      "region": "Marches",
+      "economy": "Customs",
+      "settlement": "provincial"
+    },
+    "Fen": {
+      "x": 1564,
+      "y": 1104,
+      "region": "Marches",
+      "economy": "Farms",
+      "settlement": "provincial"
+    },
+    "Arbor": {
+      "x": 1230,
+      "y": 1245,
+      "region": "Marches",
+      "economy": "Timber",
+      "settlement": "provincial"
+    },
+    "Bell": {
+      "x": 743,
+      "y": 1196,
+      "region": "Marches",
+      "economy": "Livestock",
+      "settlement": "provincial"
+    },
+    "Reef": {
+      "x": 531,
+      "y": 965,
+      "region": "Marches",
+      "economy": "Fisheries",
+      "settlement": "provincial"
+    },
+    "Locke": {
+      "x": 412,
+      "y": 700,
+      "region": "Marches",
+      "economy": "Freight",
+      "settlement": "provincial"
+    },
+    "Silt": {
+      "x": 514,
+      "y": 534,
+      "region": "Marches",
+      "economy": "Clay",
+      "settlement": "provincial"
+    },
+    "Halcyon": {
+      "x": 302,
+      "y": 325,
+      "region": "Outer Rim",
+      "economy": "Ice mining",
+      "settlement": "frontier"
+    },
+    "Thaw": {
+      "x": 714,
+      "y": 176,
+      "region": "Outer Rim",
+      "economy": "Fuel depot",
+      "settlement": "frontier"
+    },
+    "Skerry": {
+      "x": 1250,
+      "y": 157,
+      "region": "Outer Rim",
+      "economy": "Quarry",
+      "settlement": "frontier"
+    },
+    "Onyx": {
+      "x": 1725,
+      "y": 231,
+      "region": "Outer Rim",
+      "economy": "Trade",
+      "settlement": "frontier"
+    },
+    "Gale": {
+      "x": 2026,
+      "y": 495,
+      "region": "Outer Rim",
+      "economy": "Wind farms",
+      "settlement": "frontier"
+    },
+    "Tor": {
+      "x": 2088,
+      "y": 967,
+      "region": "Outer Rim",
+      "economy": "Ore mining",
+      "settlement": "frontier"
+    },
+    "Havenry": {
+      "x": 1815,
+      "y": 1306,
+      "region": "Outer Rim",
+      "economy": "Gas extraction",
+      "settlement": "frontier"
+    },
+    "Aerie": {
+      "x": 1373,
+      "y": 1418,
+      "region": "Outer Rim",
+      "economy": "Observatory",
+      "settlement": "frontier"
+    },
+    "Ember": {
+      "x": 835,
+      "y": 1391,
+      "region": "Outer Rim",
+      "economy": "Geothermal power",
+      "settlement": "frontier"
+    },
+    "Frostfall": {
+      "x": 350,
+      "y": 1261,
+      "region": "Outer Rim",
+      "economy": "Fuel depot",
+      "settlement": "frontier"
+    },
+    "Shoal": {
+      "x": 106,
+      "y": 758,
+      "region": "Outer Rim",
+      "economy": "Salt mining",
+      "settlement": "frontier"
+    },
+    "Wren": {
+      "x": 187,
+      "y": 1092,
+      "region": "Outer Rim",
+      "economy": "Rare metals",
+      "settlement": "frontier"
+    },
+    "Dust": {
+      "x": 1977,
+      "y": 196,
+      "region": "Outer Rim",
+      "economy": "Crystals",
+      "settlement": "frontier"
+    }
+  },
+  "routes": [
+    [
+      "Aster",
+      "Kora"
+    ],
+    [
+      "Kora",
+      "Lyra"
+    ],
+    [
+      "Lyra",
+      "Brass"
+    ],
+    [
+      "Brass",
+      "Vey"
+    ],
+    [
+      "Vey",
+      "Eos"
+    ],
+    [
+      "Eos",
+      "Cato"
+    ],
+    [
+      "Cato",
+      "Tyre"
+    ],
+    [
+      "Tyre",
+      "Iona"
+    ],
+    [
+      "Iona",
+      "Pallas"
+    ],
+    [
+      "Pallas",
+      "Argo"
+    ],
+    [
+      "Argo",
+      "Aster"
+    ],
+    [
+      "Aster",
+      "Lux"
+    ],
+    [
+      "Argo",
+      "Lux"
+    ],
+    [
+      "Pallas",
+      "Delta"
+    ],
+    [
+      "Lux",
+      "Midas"
+    ],
+    [
+      "Lyra",
+      "Midas"
+    ],
+    [
+      "Midas",
+      "Orra"
+    ],
+    [
+      "Brass",
+      "Orra"
+    ],
+    [
+      "Orra",
+      "Vey"
+    ],
+    [
+      "Eos",
+      "Sable"
+    ],
+    [
+      "Sable",
+      "Orra"
+    ],
+    [
+      "Midas",
+      "Delta"
+    ],
+    [
+      "Delta",
+      "Sable"
+    ],
+    [
+      "Tyre",
+      "Delta"
+    ],
+    [
+      "Caldera",
+      "Nacre"
+    ],
+    [
+      "Nacre",
+      "Kora"
+    ],
+    [
+      "Brass",
+      "Torrent"
+    ],
+    [
+      "Torrent",
+      "Keld"
+    ],
+    [
+      "Keld",
+      "Vey"
+    ],
+    [
+      "Keld",
+      "Rook"
+    ],
+    [
+      "Rook",
+      "Fen"
+    ],
+    [
+      "Fen",
+      "Eos"
+    ],
+    [
+      "Cato",
+      "Arbor"
+    ],
+    [
+      "Iona",
+      "Bell"
+    ],
+    [
+      "Bell",
+      "Reef"
+    ],
+    [
+      "Reef",
+      "Argo"
+    ],
+    [
+      "Reef",
+      "Locke"
+    ],
+    [
+      "Locke",
+      "Silt"
+    ],
+    [
+      "Silt",
+      "Caldera"
+    ],
+    [
+      "Halcyon",
+      "Thaw"
+    ],
+    [
+      "Thaw",
+      "Skerry"
+    ],
+    [
+      "Skerry",
+      "Onyx"
+    ],
+    [
+      "Onyx",
+      "Gale"
+    ],
+    [
+      "Gale",
+      "Tor"
+    ],
+    [
+      "Tor",
+      "Havenry"
+    ],
+    [
+      "Havenry",
+      "Aerie"
+    ],
+    [
+      "Aerie",
+      "Ember"
+    ],
+    [
+      "Ember",
+      "Frostfall"
+    ],
+    [
+      "Frostfall",
+      "Shoal"
+    ],
+    [
+      "Shoal",
+      "Halcyon"
+    ],
+    [
+      "Tor",
+      "Rook"
+    ],
+    [
+      "Aerie",
+      "Arbor"
+    ],
+    [
+      "Shoal",
+      "Locke"
+    ],
+    [
+      "Frostfall",
+      "Wren"
+    ],
+    [
+      "Onyx",
+      "Dust"
+    ]
+  ]
+}
