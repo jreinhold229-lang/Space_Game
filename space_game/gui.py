@@ -4,6 +4,7 @@ from tkinter import ttk, messagebox
 from tkinter.scrolledtext import ScrolledText
 
 from .battle_gui import BattleWindow
+from .land_board import open_ground_map
 from . import encounter, combat, orders, production, planets
 from .planets import INK, PANEL, DIM, TEXT, AQUA, GOLD, RED
 from .__main__ import command
@@ -260,6 +261,7 @@ class CommandDeck:
         label(row(parent), "Order committed" if k in self.actions else "Combat begins on hostile arrival.", DIM)
 
     def army(self, pending):
+        button(row(self.controls), "Ground map", lambda: open_ground_map(self.root, self.selected))
         moved = {o["unit"] for o in pending if o["action"] == "move"}
         self.destinations = set()
         for key, unit in self.future["military_units"].items():
